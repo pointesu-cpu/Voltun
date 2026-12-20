@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Voltun", // required by Discord API, not shown in the client
-        state: "Welcome To Voltun Community",     // this is what people actually see
+        name: "Voltun Community", // required by Discord API, not shown in the client
+        state: "/help",     // this is what people actually see
         type: 1,               // Custom
       },
     ],
